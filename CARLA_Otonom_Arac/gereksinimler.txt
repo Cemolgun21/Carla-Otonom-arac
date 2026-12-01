@@ -1,0 +1,5 @@
+# CARLA Python API: CARLA paketinin içindeki yerel cp312 Windows wheel dosyası.
+numpy==1.26.4
+pygame==2.6.1
+shapely==2.2.0
+networkx==3.7
